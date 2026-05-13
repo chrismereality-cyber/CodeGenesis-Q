@@ -1,0 +1,9 @@
+{
+  "name": "codegenesis-q",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd apps/web && npm run dev",
+    "dev:backend": "cd apps/api && python3 -m uvicorn main:app --reload --port 8000"
+  }
+}
